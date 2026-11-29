@@ -563,23 +563,23 @@ const Home = () => {
                   <div className="d-flex align-items-center justify-content-center justify-content-lg-start mb-2">
                     <i className="bi bi-check-circle-fill me-2 me-lg-3 dark-text"></i>
                     <span>
-                      Thorough assessment and a clear, goal-based treatment
-                      plan.
+                      Thorough dental assessment and a personalised treatment
+                      plan tailored to your oral health needs.
                     </span>
                   </div>
                   <div className="d-flex align-items-center justify-content-center justify-content-lg-start mb-2">
                     <i className="bi bi-check-circle-fill me-2 me-lg-3 dark-text"></i>
                     <span>
-                      Hands-on therapy combined with targeted exercise
-                      rehabilitation.
+                      Gentle, modern dental treatments to restore comfort,
+                      function and confidence in your smile.
                     </span>
                   </div>
 
                   <div className="d-flex align-items-center justify-content-center justify-content-lg-start mb-2">
                     <i className="bi bi-check-circle-fill me-2 me-lg-3 dark-text"></i>
                     <span>
-                      Movement retraining and education to prevent pain from
-                      returning.
+                      Preventive guidance and ongoing care to help protect your
+                      teeth and gums for the long term.
                     </span>
                   </div>
                 </motion.div>

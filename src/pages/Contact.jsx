@@ -142,7 +142,17 @@ export default function ContactInfo() {
       type: "location",
       icon: "bi bi-geo-alt-fill",
       title: "Location",
-      content: "37 Desborough Rd, Colyton NSW 2760",
+      content: (
+        <>
+          <a
+            href="https://maps.app.goo.gl/jJ5fj8DQ1HkUHzNE7"
+            className="d-block para text-decoration-none"
+            aria-label="View Uniworld Dental Care location on Google Maps"
+          >
+            No 8/1 A 9 Road, Kilinochchi
+          </a>
+        </>
+      ),
       badge: false,
     },
     {
@@ -152,11 +162,11 @@ export default function ContactInfo() {
       content: (
         <>
           <a
-            href="mailto:info@uniworlddentalcare.com.au"
+            href="mailto:uniworlddentalcare@gmail.com"
             className="d-block para text-decoration-none"
-            aria-label="Email Uniworld Dental Care at info@uniworlddentalcare.com.au"
+            aria-label="Email Uniworld Dental Care at uniworlddentalcare@gmail.com"
           >
-            info@uniworlddentalcare.com.au
+            uniworlddentalcare@gmail.com
           </a>
         </>
       ),
@@ -169,18 +179,15 @@ export default function ContactInfo() {
       content: (
         <>
           <a
-            href="tel:0433642826"
+            href="tel:0778884551"
             className="d-block para text-decoration-none"
-            aria-label="Call Uniworld Dental Care on 0433 642 826"
+            aria-label="Call Uniworld Dental Care on 
+077 888 4551"
           >
-            0433 642 826
+            
+077 888 4551
           </a>
-          {/* <a
-            href="tel:+02895867781"
-            className="d-block para text-decoration-none"
-          >
-            (+02) 895 867 781
-          </a> */}
+         
         </>
       ),
       badge: false,
@@ -191,8 +198,8 @@ export default function ContactInfo() {
       title: "Work Hours",
       content: (
         <>
-          <div>Mon to Fri: 9:00 To 6:00 PM</div>
-          <div>Sat: 9:00 AM To 1:00 PM</div>
+          <div>Mon to Sun: 9:00 To 6:00 PM</div>
+          
          
         </>
       ),
@@ -430,14 +437,15 @@ export default function ContactInfo() {
         <section className="pt-5 ">
           <iframe
             title="Google Map"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3316.1072882600074!2d150.7993807!3d-33.7837275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129a9d8445d9cd%3A0xf8b4fc5ff5c9705c!2s37%20Desborough%20Rd%2C%20Colyton%20NSW%202760%2C%20Australia!5e0!3m2!1sen!2slk!4v1770023746070!5m2!1sen!2slk"
-            width="100%"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3854.538304773204!2d80.40670693701571!3d9.373050096104379!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3afe953398332f75%3A0x840d7cfdcf9e4796!2sUniworld%20dental%20care%20and%20Implant%20centre!5e1!3m2!1sen!2slk!4v1795935963208!5m2!1sen!2slk"
             height="600"
+            width="100%"
             className="map-iframe"
             allowFullScreen=""
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           ></iframe>
+          
         </section>
         <ScrollingInfo />
       </div>

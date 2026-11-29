@@ -199,19 +199,19 @@ export const painTypesData = [
 export const scrollingInfoData = [
   {
     id: 1,
-    text: "Book Appointment: 0433 642 826",
+    text: "Book Appointment: 077 888 4551",
   },
   {
     id: 2,
-    text: "Working Hours: Mon to Fri 9:00 AM To 6:00 PM, Sat 9:00 AM to 1:00 PM",
+    text: "Working Hours: Mon to Sun 9:00 AM To 6:00 PM",
   },
   {
     id: 3,
-    text: "Emergency No: 0433 642 826",
+    text: "Emergency No: 077 888 4551",
   },
   {
     id: 4,
-    text: "For Any Additional Inquiries: info@uniworlddentalcare.com.au",
+    text: "For Any Additional Inquiries: uniworlddentalcare@gmail.com",
   },
 ];
 // Page Banner Data
@@ -263,71 +263,71 @@ export const reviewData = [
     reviewText:
       "My GP recommended Priyanka after I sustained a sports injury, and I’m so glad I followed that advice. From the first session, she was professional, attentive, and incredibly knowledgeable. She took time to understand my lifestyle and goals, making the treatment feel truly personalised. She explained everything clearly, gave practical home exercises, and ensured I progressed at a safe pace. My recovery was quicker and smoother than expected, and I feel confident returning to sport. Priyanka has set the bar high - I won’t be going anywhere else.",
     profileImg: author,
-    name: "Pradeep Wickramanayaka",
-    work: "Local Guide",
+    name: "Kamalathasan Kathirchelvan",
+    work: "Software Engineer",
   },
   {
     id: 2,
     reviewText:
       "Went in with so much pain from tennis elbow and Priyanka was so knowledgeable and caring. Almost immediately I could feel the relief. So thankful for her and would definitely recommend anyone to her.",
     profileImg: author,
-    name: "Lyle Behrens",
-    work: "Local Guide",
+    name: "Sritharan Pavithiran",
+    work: "Electrical Engineer",
   },
   {
     id: 3,
     reviewText:
       "I went to Priyanka for my sore knee only to find it was my back that was the problem. After treatment, the pain reduced and it was the best I’ve felt in years. The follow-up exercises were easy to fit into my routine and made such a difference. Priyanka was so caring. The clinic was easy to access, beautiful, welcoming, private, professional, and very clean. Calm and healing atmosphere - I will definitely be going back.",
     profileImg: author,
-    name: "Fiona Koduah",
-    work: "",
+    name: "Uthayakumar Kishopiriyan",
+    work: "Quantity Surveyor",
   },
   {
     id: 4,
     reviewText:
       "I would like to express my sincere gratitude to Priyanka for the exceptional physiotherapy she provided. From the moment I walked in, I felt welcomed and at ease. She listened carefully and tailored the treatment plan to my needs. Her gentle yet effective techniques relieved my pain and improved my mobility. Her warm and compassionate approach made it comfortable to ask questions. Truly a remarkable physiodentist.",
     profileImg: author,
-    name: "Logini Sundar",
-    work: "",
+    name: "Shanmukam Mathulan",
+    work: "Devops Engineer",
   },
   {
     id: 5,
     reviewText:
       "I recommend MaxFit - Priyanka does a wonderful job. I improved a lot after my shoulder operation. So happy. She is professional, polite, and very understanding. I will be going there again and again.",
     profileImg: author,
-    name: "Demi Koumpridis",
-    work: "",
+    name: "Puspakaran Kuperan",
+    work: "Doctor",
   },
   {
     id: 6,
     reviewText:
       "I went to Priyanka with frozen shoulder and then with back pain. She helped me a lot. I highly recommend MaxFit!",
     profileImg: author,
-    name: "Elizabetta Sremko",
-    work: "",
+    name: "Sivakumar Sivarajah",
+    work: "Engineer",
   },
   {
     id: 7,
     reviewText:
       "Priyanka is extremely friendly and knowledgeable. Highly recommend her and MaxFit Physiotherapy.",
     profileImg: author,
-    name: "Jeremy Pucheta",
-    work: "Local Guide",
+    name: "Balakirishnan Hamshikan",
+    work: "Civil Engineer",
   },
   {
     id: 8,
     reviewText:
       "Great experience - very satisfied with the service. Comfortable and nice environment. Thank you!",
     profileImg: author,
-    name: "Que Boii",
-    work: "",
+    name: "Sivaskaran Kinthusan",
+    work: "Data Analyst",
   },
   {
     id: 9,
     reviewText: "Best service and helped me a lot",
     profileImg: author,
-    name: "Rupak Raj",
-    work: "",
+    name: "Yogeswaran Easopithan",
+    work: "Computer Engineer",
   },
 ];
 
@@ -335,175 +335,172 @@ export const blogData = [
   {
     id: 1,
     image: post1,
-    alt: "Benefits of physiotherapy",
-    title: "10 Essential Benefits of Regular Physiotherapy",
+    alt: "Dental checkup and oral health",
+    title: "10 Essential Benefits of Regular Dental Checkups",
     readMoreText: "Read More",
-    category: "Health & Wellness",
+    category: "Dental Health",
 
     para1:
-      "In today’s fast-paced world, aches, pains, and injuries are increasingly common-whether from long hours at a desk, sports, repetitive tasks, or the natural effects of ageing. While many people wait until pain becomes unbearable, regular physiotherapy offers a proactive and powerful approach to long-term movement and wellbeing.",
+      "Regular dental checkups are essential for preventing tooth decay, gum disease, and other oral health problems. Early detection makes treatment easier, more comfortable, and often more affordable.",
 
     para2:
-      "Physiotherapy provides natural, effective pain relief through hands-on therapy, soft tissue techniques, joint mobilisation, and tailored exercise programs. Rather than masking symptoms, treatment focuses on addressing the root cause of pain for longer-lasting results.",
+      "Professional dental examinations allow dentists to identify cavities, gum inflammation, infection, enamel damage, and oral abnormalities before they become painful or serious.",
 
     para3:
-      "Regular physiotherapy improves strength, stability, mobility, and flexibility. By strengthening supporting muscles and correcting movement patterns, it reduces joint stress and lowers the risk of injury.",
+      "Routine professional cleaning removes plaque and tartar that regular brushing and flossing cannot fully eliminate. This helps maintain healthy gums and fresher breath.",
 
     para4:
-      "One of the greatest benefits of physiotherapy is injury prevention. Ongoing assessment identifies imbalances early, helping protect your body and improve long-term performance, posture, and movement efficiency.",
+      "Dental visits also help screen for oral cancer and other health concerns. Your dentist can provide personalised advice for brushing, flossing, diet, and lifestyle habits.",
 
-    subtitle: "Why make physiotherapy part of your routine?",
+    subtitle: "Why should you visit the dentist regularly?",
 
-    list1: "Natural pain relief without relying on medication",
-    list2: "Improved strength, balance, and joint stability",
-    list3: "Faster recovery after injury or surgery",
-    list4: "Reduced risk of future injuries",
-    list5: "Better posture, mobility, and independence",
+    list1: "Early detection of tooth decay and gum disease",
+    list2: "Professional removal of plaque and tartar",
+    list3: "Prevention of tooth loss and costly treatments",
+    list4: "Better breath and a cleaner, healthier smile",
+    list5: "Personalised advice for your oral health",
 
     para5:
-      "Physiotherapy also plays a vital role in managing chronic conditions such as arthritis, persistent back pain, and tendinopathy. Consistent care helps reduce flare-ups, maintain mobility, and improve quality of life.",
+      "Regular dental care is especially important for children, older adults, and patients with diabetes or gum disease. Consistent visits support lifelong oral health.",
 
     para6:
-      "Physiotherapy is not just for injuries-it’s an investment in long-term health. Whether your goal is pain relief, improved mobility, or healthy ageing, physiotherapy helps you move better, feel stronger, and live well.",
+      "A healthy smile contributes to better eating, clear speech, confidence, and overall wellbeing. Preventive dental care is an important investment in your health.",
   },
   {
     id: 2,
     image: post2,
-    alt: "Correct posture importance",
-    title: "The Importance of Correct Posture and How to Improve It",
+    alt: "Correct brushing and flossing technique",
+    title: "How to Brush and Floss Your Teeth Correctly",
     readMoreText: "Read More",
-    category: "Posture & Ergonomics",
+    category: "Oral Hygiene",
 
     para1:
-      "Poor posture is one of the most common contributors to neck pain, back stiffness, headaches, shoulder tightness, and fatigue. Long hours sitting, screen use, and daily habits can place unnecessary strain on the spine and muscles.",
+      "Good oral hygiene depends on proper brushing and flossing techniques. Using the right method helps remove plaque, protect enamel, and prevent gum disease.",
 
     para2:
-      "Correct posture keeps joints aligned, muscles balanced, and movement efficient. When posture improves, breathing becomes easier, energy levels rise, and everyday movement feels more comfortable.",
+      "Brush twice a day with a soft-bristled toothbrush and fluoride toothpaste. Hold the brush at a gentle angle and clean every tooth surface using small circular movements.",
 
     para3:
-      "Posture is not permanent-it is a habit. With awareness, strengthening, and movement retraining, posture can improve at any age.",
+      "Floss once a day to remove plaque and food particles between the teeth and below the gumline, where a toothbrush cannot reach.",
 
     para4:
-      "Physiotherapy helps identify the cause of poor posture and provides hands-on treatment, strengthening exercises, and ergonomic advice to restore healthy alignment.",
+      "Replace your toothbrush every three to four months or sooner if the bristles become worn. Electric toothbrushes can also help improve brushing consistency.",
 
-    subtitle: "Simple steps to improve posture",
+    subtitle: "Simple oral hygiene tips",
 
-    list1: "Adjust your sitting and workstation setup",
-    list2: "Strengthen core and upper back muscles",
-    list3: "Take frequent movement breaks",
-    list4: "Practice mindful posture checks",
-    list5: "Seek professional assessment if pain persists",
+    list1: "Brush for at least two minutes twice daily",
+    list2: "Clean between every tooth with dental floss",
+    list3: "Use fluoride toothpaste as recommended",
+    list4: "Replace your toothbrush regularly",
+    list5: "Avoid rinsing with water immediately after brushing",
 
     para5:
-      "Improving posture is not about holding tension-it’s about developing balanced habits that support your spine and reduce strain during daily activities.",
+      "If brushing or flossing causes bleeding or discomfort, do not stop. Persistent bleeding gums may indicate gum disease and should be assessed by a dentist.",
 
     para6:
-      "Small, consistent changes can lead to significant improvements in comfort, confidence, and long-term spinal health.",
+      "Consistent oral hygiene, along with regular dental checkups, helps keep your teeth and gums healthy for life.",
   },
-
   {
     id: 3,
     image: post3,
-    alt: "Healthy posture for kids",
-    title: "Healthy Posture for Kids During Study & Screen Time",
+    alt: "Children visiting a dentist",
+    title: "When Should Children First Visit the Dentist?",
     readMoreText: "Read More",
-    category: "Children’s Health",
+    category: "Children’s Dentistry",
 
     para1:
-      "Children today spend more time studying, using devices, and sitting than ever before. Without proper posture, this can lead to neck pain, back strain, headaches, and reduced concentration.",
+      "Children should visit a dentist by their first birthday or within six months of their first tooth appearing. Early visits help establish positive dental habits.",
 
     para2:
-      "Children’s bodies are still developing. Good posture supports spine alignment, muscle growth, breathing efficiency, and healthy movement patterns.",
+      "A child-friendly dental visit focuses on prevention, education, and a gentle introduction to dental care. It is also an opportunity to identify developmental or oral health concerns early.",
 
     para3:
-      "An ergonomic study setup, correct screen height, and back support help protect growing bodies during schoolwork and screen time.",
+      "Baby teeth are important for chewing, speech development, guiding adult teeth, and maintaining space in the jaw. Decay in baby teeth should not be ignored.",
 
     para4:
-      "Movement breaks are essential. Even perfect posture becomes stressful if held too long. Regular movement keeps muscles active and improves focus.",
+      "Parents can reduce tooth decay by limiting sugary snacks and drinks, helping children brush twice daily, and supervising brushing until the child has good coordination.",
 
-    subtitle: "Signs your child may need help",
+    subtitle: "Signs your child may need a dental assessment",
 
-    list1: "Frequent headaches or neck pain",
-    list2: "Rounded shoulders or slouching",
-    list3: "Difficulty sitting comfortably",
-    list4: "Recurring aches or stiffness",
-    list5: "Fatigue during study time",
+    list1: "Tooth pain or sensitivity",
+    list2: "Brown or white spots on teeth",
+    list3: "Persistent bad breath",
+    list4: "Difficulty chewing or tooth grinding",
+    list5: "Changes in tooth colour or swelling",
 
     para5:
-      "Physiotherapy can assess posture, movement patterns, and muscle balance, providing child-friendly exercises and guidance.",
+      "Dental visits help children become comfortable in the dental environment while giving parents practical guidance about oral care.",
 
     para6:
-      "Early intervention helps prevent long-term issues and builds healthy movement habits that last a lifetime.",
+      "Starting dental care early builds confidence, prevents serious decay, and gives your child the best chance of maintaining a healthy smile.",
   },
-
   {
     id: 4,
     image: post1,
-    alt: "Pain in kids not growing pains",
-    title: "Pain in Kids Is Not Always ‘Growing Pains’",
+    alt: "Dental emergency for a broken tooth",
+    title: "What to Do in a Dental Emergency",
     readMoreText: "Read More",
-    category: "Paediatric Physiotherapy",
+    category: "Emergency Dentistry",
 
     para1:
-      "Many parents assume recurring pain in children is simply ‘growing pains’. While growing pains exist, not all pain should be dismissed as normal development.",
+      "Dental emergencies require prompt attention. Common emergencies include severe toothache, broken or knocked-out teeth, facial swelling, infections, and uncontrolled bleeding.",
 
     para2:
-      "True growing pains usually affect both legs, occur at night, and do not interfere with daily activity. Pain that persists, returns frequently, or affects movement may indicate another issue.",
+      "For a painful or broken tooth, rinse your mouth gently with warm water and use a cold compress outside the cheek. Avoid placing aspirin directly on the gums or tooth.",
 
     para3:
-      "Common causes include muscle tightness, posture issues, overuse from sports, flat feet, or excessive flexibility.",
+      "If a tooth is knocked out, hold it by the crown and gently rinse it if necessary. Try to place it in the socket or keep it in milk while seeking urgent dental care.",
 
     para4:
-      "Physiotherapy identifies the root cause through assessment of posture, movement, strength, and flexibility.",
+      "Facial swelling, fever, difficulty swallowing, or severe pain may indicate a serious infection. Contact a dentist or emergency medical service immediately.",
 
-    subtitle: "When to seek professional advice",
+    subtitle: "When to seek urgent dental care",
 
-    list1: "Pain on one side only",
-    list2: "Limping or altered walking",
-    list3: "Pain lasting more than two weeks",
-    list4: "Pain affecting sleep or activity",
-    list5: "Swelling or joint stiffness",
+    list1: "Persistent or severe toothache",
+    list2: "A knocked-out or fractured tooth",
+    list3: "Dental abscess or facial swelling",
+    list4: "Bleeding that does not stop",
+    list5: "A lost filling or dental crown",
 
     para5:
-      "Early treatment prevents long-term movement problems and helps children stay confident and active.",
+      "Quick treatment improves the chance of saving a damaged tooth and prevents infection from spreading.",
 
     para6:
-      "Children should not grow up believing pain is normal. Physiotherapy helps kids move comfortably and safely.",
+      "Keep our dental emergency contact details easily available and seek prompt professional advice whenever you experience sudden oral pain or injury.",
   },
-
   {
     id: 5,
     image: post2,
-    alt: "Choosing the right footwear",
-    title: "Choosing the Right Shoes: Why Proper Footwear Matters",
+    alt: "Dental implants replacing missing teeth",
+    title: "Dental Implants: A Long-Term Tooth Replacement Option",
     readMoreText: "Read More",
-    category: "Foot & Gait Health",
+    category: "Restorative Dentistry",
 
     para1:
-      "Footwear plays a major role in posture, joint health, and overall movement. Poor shoes can contribute to foot pain, knee discomfort, hip stiffness, and back pain.",
+      "Missing teeth can affect chewing, speech, jaw health, and confidence. Dental implants provide a durable tooth replacement designed to look and feel natural.",
 
     para2:
-      "Supportive footwear helps maintain natural foot alignment, absorb shock, and reduce unnecessary strain throughout the body.",
+      "A dental implant is placed into the jawbone and acts as an artificial tooth root. Once healed, it supports a crown, bridge, or denture.",
 
     para3:
-      "Different activities require different footwear. Running, work, and daily walking all place unique demands on your feet.",
+      "Implants help preserve jawbone, prevent nearby teeth from shifting, and restore biting function. Suitability depends on bone health, gum condition, and general health.",
 
     para4:
-      "Physiotherapy assessments help identify foot mechanics and recommend appropriate footwear or orthotics when needed.",
+      "The implant process includes assessment, treatment planning, implant placement, healing, and final restoration. It may take several months to complete.",
 
-    subtitle: "Signs your shoes may be causing problems",
+    subtitle: "Benefits of dental implants",
 
-    list1: "Heel, arch, or forefoot pain",
-    list2: "Knee, hip, or lower back discomfort",
-    list3: "Uneven shoe wear",
-    list4: "Feeling unstable while walking",
-    list5: "Pain after prolonged standing",
+    list1: "Natural-looking and comfortable results",
+    list2: "Improved chewing and speech",
+    list3: "Long-lasting tooth replacement",
+    list4: "Support for jawbone and facial structure",
+    list5: "No need to alter neighbouring healthy teeth",
 
     para5:
-      "Shoes wear out gradually. Replacing footwear regularly prevents subtle biomechanical changes that lead to pain.",
+      "Good oral hygiene and regular dental visits are essential for long-term implant success. Smoking and uncontrolled gum disease may reduce outcomes.",
 
     para6:
-      "Proper footwear is preventative healthcare-supporting movement, posture, and long-term comfort.",
+      "Your dentist can explain whether implants, bridges, dentures, or another restorative treatment is the most suitable option for your smile.",
   },
 ];
 

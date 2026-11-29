@@ -31,8 +31,8 @@ const socialLinks = [
 ];
 
 const workingHours = [
-  { days: "Mon to Fri", time: "9:00 AM to 6:00 PM" },
-  { days: "Sat", time: "9:00 AM to 1:00 PM" },
+  { days: "Mon to Sun", time: "9:00 AM to 6:00 PM" },
+
 ];
 
 const moreServices = [
@@ -50,23 +50,23 @@ const moreServices = [
 const contactInfo = [
   {
     icon: "bi bi-telephone",
-    text: "0433 642 826",
-    href: "tel:0433642826",
-    label: "Call Maxfit Physiotherapy at 0433 642 826",
+    text: "077 888 4551",
+    href: "tel:0778884551",
+    label: "Call Uniworld Dental Care at 077 888 4551",
     type: "phone",
   },
   {
     icon: "bi bi-envelope",
-    text: "info@maxfitphysiotherapy.com.au",
-    href: "mailto:info@maxfitphysiotherapy.com.au",
-    label: "Email Maxfit Physiotherapy at info@maxfitphysiotherapy.com.au",
+    text: "uniworlddentalcare@gmail.com",
+    href: "mailto:uniworlddentalcare@gmail.com",
+    label: "Email Uniworld Dental Care at uniworlddentalcare@gmail.com",
     type: "email",
   },
   {
     icon: "bi bi-geo-alt",
     text: "in front of Kilinochchi general hospital, Ananthapuram, No 8/1 A 9 Road, Kilinochchi",
-    href: "https://share.google/kFS4e9obTS31nF560",
-    label: "View Maxfit Physiotherapy location on Google Maps",
+    href: "https://maps.app.goo.gl/jJ5fj8DQ1HkUHzNE7",
+    label: "View Uniworld Dental Care location on Google Maps",
     type: "address",
     external: true,
   }
@@ -204,7 +204,7 @@ const Footer = () => {
           <div className="row align-items-center">
             <div className="col-md-6 text-center text-md-start mb-2 mb-md-0">
               <p className="text-light mb-0">
-                Copyright {new Date().getFullYear()} Connect infiniq group. All Rights
+                Copyright {new Date().getFullYear()} Innovaa group. All Rights
                 Reserved.
               </p>
             </div>
@@ -219,9 +219,9 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-decoration-none text-white"
-                    aria-label="CI Group website"
+                    aria-label="Innovaa group website"
                   >
-                    CI Group
+                    Innovaa Group
                   </a>
                 </p>
               </div>

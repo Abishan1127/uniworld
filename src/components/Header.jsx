@@ -56,7 +56,7 @@ export default function Header() {
     {
       icon: "bi-geo-alt-fill",
       text: "In front of Kilinochchi general hospital, Ananthapuram, No 8/1 A 9 Road, Kilinochchi",
-      href: "https://share.google/kFS4e9obTS31nF560",
+      href: "https://maps.app.goo.gl/jJ5fj8DQ1HkUHzNE7",
       label: "View Uniworld Dental Care location on Google Maps",
     },
   ];

@@ -256,8 +256,8 @@ const About = () => {
               viewport={{ once: true }}
             >
               <p className="display-5 fw-bold">
-                <span className="light-text">From Clear Vision </span>
-                <span className="dark-text">to Confident Movement</span>
+                <span className="light-text">From Healthy Teeth </span>
+                <span className="dark-text">to Confident Smiles</span>
               </p>
             </motion.div>
 
@@ -446,7 +446,7 @@ const About = () => {
                       <img
                         src={videoIm}
                         className="about-video-image"
-                        alt="Physiotherapy"
+                        alt="Modern dental care"
                       />
                       <div className="video-play-button position-absolute top-50 start-50 translate-middle z-2 ">
                         <a
@@ -476,7 +476,7 @@ const About = () => {
                   viewport={{ once: true }}
                 >
                   <h6 className="bg-white mb-3 light-text py-2 px-3 rounded-5 heading text-center text-lg-start">
-                    Quality Treatment
+                    Quality Dental Treatment
                   </h6>
                 </motion.div>
 
@@ -489,10 +489,10 @@ const About = () => {
                   viewport={{ once: true }}
                 >
                   <h2 className="display-5 fw-bold mb-4 heading">
-                    <span className="light-text">Solution to Your Pain</span>
+                    <span className="light-text">Complete Dental Solutions</span>
                     <span className="dark-text">
                       {" "}
-                      With <br /> Personalised Care
+                      With Personalised Care
                     </span>
                   </h2>
                 </motion.div>
@@ -505,10 +505,9 @@ const About = () => {
                   transition={{ duration: 0.8, delay: 0.3 }}
                   viewport={{ once: true }}
                 >
-                  At MAXFIT Physiotherapy, we take time to understand your pain,
-                  goals, and daily challenges-then create an evidence-based plan
-                  that treats the root cause, not just the symptoms, for
-                  long-lasting results.
+                  At Uniworld Dental Care, we take time to understand your concerns,
+                  dental goals, and overall health—then create a personalised treatment
+                  plan using modern, evidence-based dental care for lasting results.
                 </motion.p>
 
                 {/* Bullet Points */}
@@ -527,9 +526,9 @@ const About = () => {
                   viewport={{ once: true }}
                 >
                   {[
-                    "Thorough assessment and a clear, goal-based treatment plan.",
-                    "Hands-on therapy combined with targeted exercise rehabilitation.",
-                    "Movement retraining and education to prevent pain from returning.",
+                    "A thorough examination and a clear, personalised treatment plan.",
+                    "Preventive, restorative and cosmetic dentistry using modern techniques.",
+                    "Practical guidance to maintain a healthy smile and prevent dental problems.",
                   ].map((point, i) => (
                     <motion.div
                       key={i}
@@ -550,99 +549,8 @@ const About = () => {
           </div>
         </section>
 
-        {/* therapy process */}
-        <section className="py-5">
-          <div className="container d-flex flex-column align-items-center justify-content-center">
-            <div className="d-flex align-items-center justify-content-center  mb-3">
-              <h6 className="white-back mb-3 light-text py-2 px-3 rounded-5 heading">
-                Therapy Process
-              </h6>
-            </div>
-            <div className="d-flex align-items-center justify-content-center text-center mb-5">
-              <p className="display-5 fw-bold">
-                <span className="light-text">What </span>
-                <span className="dark-text">Our Dentist Process</span>
-              </p>
-            </div>
-            <div className="d-flex justify-content-center align-items-center col-md-9 position-relative process-container-top">
-              <div className="col-md-4 d-flex justify-content-center">
-                <img
-                  src={arrowRightDown}
-                  alt="progress arrow"
-                  className="d-none d-lg-block process-arrow-between process-arrow-width"
-                />{" "}
-              </div>
-              <div className="col-md-4 d-flex justify-content-center">
-                <img
-                  src={arrowRightDown}
-                  alt="progress arrow"
-                  className="d-none d-lg-block process-arrow-between  process-arrow-width"
-                />{" "}
-              </div>
-              <div className="col-md-4 d-flex justify-content-center ">
-                <img
-                  src={arrowRightDown}
-                  alt="progress arrow"
-                  className="d-none d-lg-block process-arrow-between  process-arrow-width"
-                />{" "}
-              </div>
-            </div>
-
-            <div className="row align-items-center position-relative">
-              {processSteps.map((step, index) => (
-                <motion.div
-                  key={step.id}
-                  className="col-lg-3 col-md-6 mb-4"
-                  initial={{ opacity: 0, y: 40 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.2 }}
-                  viewport={{ once: true }}
-                >
-                  <div className="d-flex flex-column align-items-center justify-content-center text-center">
-                    {/* Circle Image */}
-                    <motion.div
-                      className="mb-4"
-                      initial={{ scale: 0 }}
-                      whileInView={{ scale: 1 }}
-                      transition={{ duration: 0.6, delay: index * 0.2 + 0.2 }}
-                      viewport={{ once: true }}
-                    >
-                      <div className="rounded-circle mx-auto d-flex align-items-center justify-content-center overflow-hidden process-circle">
-                        <img
-                          src={step.img}
-                          alt={step.title}
-                          className="img-fluid process-circle-image w-100 h-100"
-                        />
-                      </div>
-                    </motion.div>
-
-                    {/* Title */}
-                    <motion.h5
-                      className="fw-bold mb-3 dark-text heading px-4"
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.5, delay: index * 0.2 + 0.4 }}
-                      viewport={{ once: true }}
-                    >
-                      {step.title}
-                    </motion.h5>
-
-                    {/* Description */}
-                    <motion.p
-                      className="para mb-0"
-                      initial={{ opacity: 0 }}
-                      whileInView={{ opacity: 1 }}
-                      transition={{ duration: 0.6, delay: index * 0.2 + 0.6 }}
-                      viewport={{ once: true }}
-                    >
-                      {step.desc}
-                    </motion.p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
+       
+       
 
         {/* Review section */}
         <ReviewSection />
