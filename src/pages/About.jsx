@@ -10,7 +10,7 @@ import CustomButton from "../components/Button";
 import ServiceCard from "../components/ServiceCard";
 import ReviewSection from "../components/ReviewSection";
 import { Figure } from "react-bootstrap";
-import videoIm from "../assets/Images/quality-treatment-video-img.jpg";
+import videoIm from "../assets/Images/quality-treatment-video-img1.jpg";
 import vision1 from "../assets/Images/icon-service-1.svg";
 import vision2 from "../assets/Images/icon-service-2.svg";
 import vision3 from "../assets/Images/icon-service-3.svg";
@@ -439,10 +439,10 @@ const About = () => {
           <div className="container">
             <div className="row align-items-center">
               {/* Images Section */}
-              <div className="col-12 col-lg-6 mb-4 mb-lg-0">
+              <div className="col-12 col-lg-6 mb-4 mb-lg-0" >
                 <div className="row g-3">
                   <div className="position-relative">
-                    <Figure className="image-anime reveal box rounded-5 about-video-figure">
+                    <Figure className="image-anime reveal box rounded-5 about-video-figure w-100 " style={{ height: "600px" }}>
                       <img
                         src={videoIm}
                         className="about-video-image"

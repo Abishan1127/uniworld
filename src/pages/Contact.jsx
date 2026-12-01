@@ -6,7 +6,7 @@ import Banner from "../components/Banner";
 import CustomButton from "../components/Button";
 import ScrollingInfo from "../components/ScrollingInfo";
 import { pageBannerData } from "../constants/Data";
-import ImageContact from "../assets/Images/contact-us-img.jpg";
+import ImageContact from "../assets/Images/contactus.jpg";
 import { Helmet } from "react-helmet-async";
 
 export default function ContactInfo() {
