@@ -4,7 +4,6 @@ import { Figure } from "react-bootstrap";
 import { motion } from "framer-motion";
 import { blogData } from "../constants/Data";
 import ScrollingInfo from "../components/ScrollingInfo";
-import { Helmet } from "react-helmet-async";
 
 const slugify = (text = "") =>
   text
@@ -37,59 +36,6 @@ const BlogDetail = () => {
 
   return (
     <>
-      <Helmet>
-        {/* Basic SEO */}
-        <title>Uniworld Dental Care | Expert Dental Services & Family Dentistry</title>
-
-        <meta
-          name="description"
-          content="Uniworld Dental Care offers comprehensive dental services including preventive, restorative and cosmetic dentistry for all ages."
-        />
-
-        <meta
-          name="keywords"
-          content="uniworld dental care, dentist near me, family dentist, cosmetic dentistry, dental implants, teeth whitening, preventive dentistry, restorative dentistry, pediatric dentistry, emergency dentist"
-        />
-
-        <meta name="author" content="Uniworld Dental Care" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://uniworlddentalcare.com.au/" />
-
-        {/* Open Graph */}
-        <meta
-          property="og:title"
-          content="Uniworld Dental Care | Expert Dental Services & Family Dentistry"
-        />
-        <meta
-          property="og:description"
-          content="Uniworld Dental Care offers comprehensive dental services including preventive, restorative and cosmetic dentistry for all ages."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://uniworlddentalcare.com/" />
-        <meta property="og:site_name" content="Uniworld Dental Care" />
-
-        {/* Social Links */}
-        <meta
-          property="og:see_also"
-          content="https://www.instagram.com/uniworlddentalcare/"
-        />
-        <meta
-          property="og:see_also"
-          content="https://www.facebook.com/uniworlddentalcare/"
-        />
-
-        {/* Facebook  */}
-        <meta property="fb:app_id" content="#" />
-        <meta property="fb:admins" content="https://www.facebook.com/uniworlddentalcare/" />
-
-        {/* Instagram */}
-        <meta name="instagram:title" content="Uniworld Dental Care" />
-        <meta
-          name="instagram:description"
-          content="Uniworld Dental Care offers comprehensive dental services including preventive, restorative and cosmetic dentistry for all ages."
-        />
-        <meta name="instagram:site" content="uniworlddentalcare" />
-      </Helmet>
 
       <div className="container-fluid p-0">
         {/* Banner Section */}

@@ -7,7 +7,6 @@ import CustomButton from "../components/Button";
 import ScrollingInfo from "../components/ScrollingInfo";
 import { pageBannerData } from "../constants/Data";
 import ImageContact from "../assets/Images/contactus.jpg";
-import { Helmet } from "react-helmet-async";
 
 export default function ContactInfo() {
   // Form state management
@@ -209,59 +208,6 @@ export default function ContactInfo() {
 
   return (
     <>
-      <Helmet>
-        {/* Basic SEO */}
-        <title>Contact Us | Uniworld Dental Care | Family & Cosmetic Dentistry</title>
-
-        <meta
-          name="description"
-          content="Contact Uniworld Dental Care for appointments, inquiries, and emergency dental services. Comprehensive care for the whole family."
-        />
-
-        <meta
-          name="keywords"
-          content="uniworld dental care contact, dentist contact, dental appointments, emergency dentist, family dentist contact, cosmetic dentistry contact"
-        />
-
-        <meta name="author" content="Uniworld Dental Care" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://uniworlddentalcare.com.au/" />
-
-        {/* Open Graph */}
-        <meta
-          property="og:title"
-          content="Contact Uniworld Dental Care | Appointments & Inquiries"
-        />
-        <meta
-          property="og:description"
-          content="Contact Uniworld Dental Care for appointments, inquiries, and emergency dental services. Comprehensive care for the whole family."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://uniworlddentalcare.com/" />
-        <meta property="og:site_name" content="Uniworld Dental Care" />
-
-        {/* Social Links */}
-        <meta
-          property="og:see_also"
-          content="https://www.instagram.com/uniworlddentalcare/"
-        />
-        <meta
-          property="og:see_also"
-          content="https://www.facebook.com/uniworlddentalcare/"
-        />
-
-        {/* Facebook  */}
-        <meta property="fb:app_id" content="#" />
-        <meta property="fb:admins" content="https://www.facebook.com/uniworlddentalcare/" />
-
-        {/* Instagram */}
-        <meta name="instagram:title" content="Uniworld Dental Care" />
-        <meta
-          name="instagram:description"
-          content="Contact Uniworld Dental Care for appointments, inquiries, and emergency dental services. Comprehensive care for the whole family."
-        />
-        <meta name="instagram:site" content="uniworlddentalcare" />
-      </Helmet>
 
       <div className="container-fluid p-0">
         <Banner bannerData={pageBannerData.contact} />

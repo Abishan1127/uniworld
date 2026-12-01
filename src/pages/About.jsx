@@ -21,7 +21,6 @@ import process3 from "../assets/Images/therapy-process-3.jpg";
 import process4 from "../assets/Images/therapy-process-4.jpg";
 import arrowRightDown from "../assets/Images/icon-right-down-arrow.svg";
 import { motion } from "framer-motion";
-import { Helmet } from "react-helmet-async";
 
 const processSteps = [
   {
@@ -87,59 +86,6 @@ const About = () => {
 
   return (
     <>
-      <Helmet>
-        {/* Basic SEO */}
-        <title>About Us | Uniworld Dental Care | Compassionate Dental Services</title>
-
-        <meta
-          name="description"
-          content="Uniworld Dental Care provides compassionate, evidence-based dental care including preventive, restorative and cosmetic services for patients of all ages."
-        />
-
-        <meta
-          name="keywords"
-          content="uniworld dental care, dentist near me, dental clinic, family dentistry, cosmetic dentistry, dental implants"
-        />
-
-        <meta name="author" content="Uniworld Dental Care" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://uniworlddentalcare.com.au/" />
-
-        {/* Open Graph */}
-        <meta
-          property="og:title"
-          content="Uniworld Dental Care | Compassionate Dental Services"
-        />
-        <meta
-          property="og:description"
-          content="Uniworld Dental Care provides compassionate, evidence-based dental care including preventive, restorative and cosmetic services for patients of all ages."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://uniworlddentalcare.com/" />
-        <meta property="og:site_name" content="Uniworld Dental Care" />
-
-        {/* Social Links */}
-        <meta
-          property="og:see_also"
-          content="https://www.instagram.com/uniworlddentalcare/"
-        />
-        <meta
-          property="og:see_also"
-          content="https://www.facebook.com/uniworlddentalcare/"
-        />
-
-        {/* Facebook  */}
-        <meta property="fb:app_id" content="#" />
-        <meta property="fb:admins" content="https://www.facebook.com/uniworlddentalcare/" />
-
-        {/* Instagram */}
-        <meta name="instagram:title" content="Uniworld Dental Care" />
-        <meta
-          name="instagram:description"
-          content="Uniworld Dental Care provides compassionate, evidence-based dental care including preventive, restorative and cosmetic services for patients of all ages."
-        />
-        <meta name="instagram:site" content="uniworlddentalcare" />
-      </Helmet>
 
       <div className="container-fluid p-0">
         {/* Banner Section */}

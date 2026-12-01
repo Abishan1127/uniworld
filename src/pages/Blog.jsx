@@ -7,7 +7,6 @@ import ScrollingInfo from "../components/ScrollingInfo";
 import NewsBlogCard from "../components/NewsBlogCard";
 import { Pagination } from "react-bootstrap";
 import { motion } from "framer-motion";
-import { Helmet } from "react-helmet-async";
 
 const Blog = () => {
   const [currentPage, setCurrentPage] = useState(1);
@@ -71,59 +70,6 @@ const Blog = () => {
 
   return (
     <>
-      <Helmet>
-        {/* Basic SEO */}
-        <title>Blogs | Uniworld Dental Care | Dental Health & Tips</title>
-
-        <meta
-          name="description"
-          content="Uniworld Dental Care blog: dental tips, oral health advice, and the latest in cosmetic and restorative dentistry."
-        />
-
-        <meta
-          name="keywords"
-          content="uniworld dental care blog, dental tips, oral health, cosmetic dentistry, restorative dentistry, dental hygiene, dental implants, teeth whitening"
-        />
-
-        <meta name="author" content="Uniworld Dental Care" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://uniworlddentalcare.com.au/" />
-
-        {/* Open Graph */}
-        <meta
-          property="og:title"
-          content="Uniworld Dental Care | Dental Health & Tips"
-        />
-        <meta
-          property="og:description"
-          content="Uniworld Dental Care blog: dental tips, oral health advice, and the latest in cosmetic and restorative dentistry."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://uniworlddentalcare.com/" />
-        <meta property="og:site_name" content="Uniworld Dental Care" />
-
-        {/* Social Links */}
-        <meta
-          property="og:see_also"
-          content="https://www.instagram.com/uniworlddentalcare/"
-        />
-        <meta
-          property="og:see_also"
-          content="https://www.facebook.com/uniworlddentalcare/"
-        />
-
-        {/* Facebook  */}
-        <meta property="fb:app_id" content="#" />
-        <meta property="fb:admins" content="https://www.facebook.com/uniworlddentalcare/" />
-
-        {/* Instagram */}
-        <meta name="instagram:title" content="Uniworld Dental Care" />
-        <meta
-          name="instagram:description"
-          content="Uniworld Dental Care blog: dental tips, oral health advice, and the latest in cosmetic and restorative dentistry."
-        />
-        <meta name="instagram:site" content="uniworlddentalcare" />
-      </Helmet>
 
       <div className="container-fluid p-0">
         {/* Banner Section */}
