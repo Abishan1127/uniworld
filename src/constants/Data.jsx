@@ -1,10 +1,10 @@
 // Gallery Images Data
-import gallery1 from "../assets/Images/dentist1.jpeg";
-import gallery2 from "../assets/Images/dentist2.jpeg";
-import gallery3 from "../assets/Images/dentist3.jpeg";
-import gallery4 from "../assets/Images/dentist4.jpeg";
-import gallery5 from "../assets/Images/dentist5.jpeg";
-import gallery6 from "../assets/Images/dentist6.jpeg";
+import gallery1 from "../assets/Images/gallery-1.avif";
+import gallery2 from "../assets/Images/gallery-2.jpg";
+import gallery3 from "../assets/Images/gallery-3.jpg";
+import gallery4 from "../assets/Images/gallery-4.jpg";
+import gallery5 from "../assets/Images/gallery-5.jpg";
+import gallery6 from "../assets/Images/gallery-6.jpg";
 
 // Review Data
 import author from "../assets/Images/google.jpg";
@@ -20,9 +20,11 @@ import pain8 from "../assets/Images/icon-need-attention-8.svg";
 import pain9 from "../assets/Images/icon-need-attention-9.svg";
 
 // Blog Images Data
-import post1 from "../assets/Images/post-1.jpg";
-import post2 from "../assets/Images/post-2.jpg";
-import post3 from "../assets/Images/post-3.jpg";
+import post1 from "../assets/Images/post1.jpg";
+import post2 from "../assets/Images/post4.jpg";
+import post3 from "../assets/Images/post6.jpg";
+import post4 from "../assets/Images/post5.jpg";
+import post5 from "../assets/Images/post3.jpg";
 
 // Hero Icons Data
 import IconHero1 from "../assets/Images/icon-1.svg";
@@ -42,6 +44,7 @@ import servicicon3 from "../assets/Images/icon-service-3.svg";
 import servicicon4 from "../assets/Images/icon-service-4.svg";
 import servicicon5 from "../assets/Images/icon-service-5.svg";
 import servicicon6 from "../assets/Images/icon-service-6.svg";
+import { i } from "framer-motion/client";
 
 export const galleryData = [
   {
@@ -436,7 +439,7 @@ export const blogData = [
   },
   {
     id: 4,
-    image: post1,
+    image: post4,
     alt: "Dental emergency for a broken tooth",
     title: "What to Do in a Dental Emergency",
     readMoreText: "Read More",
@@ -470,7 +473,7 @@ export const blogData = [
   },
   {
     id: 5,
-    image: post2,
+    image: post5,
     alt: "Dental implants replacing missing teeth",
     title: "Dental Implants: A Long-Term Tooth Replacement Option",
     readMoreText: "Read More",

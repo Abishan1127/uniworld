@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Carousel } from "bootstrap";
 import { Figure } from "react-bootstrap";
 import { motion } from "framer-motion";
-import heroVideo from "../assets/Images/heroimage.png";
+import heroVideo from "../assets/Images/hero.jpeg";
 import CustomButton from "../components/Button";
 import AboutUs from "../components/AboutUs";
 import ServiceCard from "../components/ServiceCard";
@@ -234,7 +234,7 @@ const Home = () => {
                 /> */}
                 <button className="custom-button d-flex align-items-center gap-3 light-text rounded-5 py-1 px-3 position-relative overflow-hidden border-0 bg-white">
                   <a
-                    href="tel:0433 642 826"
+                    href="tel: 077 888 4551"
                     className="custom-button-content position-relative z-1 fw-bold text-decoration-none text-dark"
                     aria-label="Call Uniworld Dental Care to book an appointment"
                   >
